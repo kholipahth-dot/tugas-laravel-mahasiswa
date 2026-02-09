@@ -1,0 +1,10 @@
+# CRUD Mahasiswa Laravel 12
+
+## Cara Menjalankan:
+1. Clone repo ini.
+2. Jalankan `composer install`.
+3. Salin `.env.example` ke `.env` dan atur database.
+4. Jalankan `php artisan key:generate`.
+5. Jalankan `php artisan migrate`.
+6. Akses di `localhost:8000/mahasiswa`.
+7.
